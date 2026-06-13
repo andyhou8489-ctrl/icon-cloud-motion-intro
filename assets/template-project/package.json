@@ -1,0 +1,14 @@
+{
+  "name": "icon-cloud-motion-intro-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HyperFrames template for a glassy gather-scatter icon-cloud intro.",
+  "dependencies": {
+    "hyperframes": "^0.6.79"
+  },
+  "scripts": {
+    "lint": "hyperframes lint",
+    "inspect": "hyperframes inspect",
+    "preview": "hyperframes preview --port 3021"
+  }
+}

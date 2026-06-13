@@ -1,0 +1,4 @@
+interface:
+  display_name: "Icon Cloud Motion Intro"
+  short_description: "Build glassy gather-scatter icon-cloud video intros"
+  default_prompt: "Use $icon-cloud-motion-intro to turn the opening of this talking-head video into a glassy gather-and-scatter icon-cloud motion intro."

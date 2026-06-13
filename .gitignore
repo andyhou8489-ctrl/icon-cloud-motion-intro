@@ -1,0 +1,7 @@
+assets/template-project/node_modules/
+assets/template-project/package-lock.json
+assets/template-project/assets/source.*
+assets/template-project/assets/*.mp4
+assets/template-project/assets/*.mov
+assets/template-project/verify/
+.DS_Store

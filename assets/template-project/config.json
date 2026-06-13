@@ -1,0 +1,41 @@
+{
+  "duration": 11.2,
+  "video": {
+    "src": "assets/source.mp4",
+    "objectFit": "cover"
+  },
+  "caption": {
+    "enabled": false,
+    "text": "这个动效就是我用 Codex 做的",
+    "start": 0.2,
+    "end": 2.4
+  },
+  "layout": {
+    "cloudCenter": { "x": 520, "y": 500 },
+    "sphereRadius": 245,
+    "subtitleSafeBottom": 220,
+    "avoidFaceRegion": { "x": 1040, "y": 220, "width": 470, "height": 610 }
+  },
+  "timing": {
+    "introStart": 0.12,
+    "gatherStart": 2.82,
+    "gatheredAt": 3.44,
+    "scatterStart": 4.16,
+    "fadeOutStart": 10.72,
+    "introEnd": 11.18
+  },
+  "icons": [
+    { "name": "Codex", "label": ">", "kind": "code", "colorA": "#7DD3FC", "colorB": "#315DFF" },
+    { "name": "ChatGPT", "label": "AI", "kind": "ai", "colorA": "#7CFFB2", "colorB": "#0E7D54" },
+    { "name": "Claude", "label": "C", "kind": "chat", "colorA": "#FFB86B", "colorB": "#B35A26" },
+    { "name": "Gemini", "label": "G", "kind": "spark", "colorA": "#9BD8FF", "colorB": "#4E46E8" },
+    { "name": "DeepSeek", "label": "D", "kind": "wave", "colorA": "#63E6BE", "colorB": "#168F7A" },
+    { "name": "PPT", "label": "P", "kind": "deck", "colorA": "#FFB15C", "colorB": "#D9471F" },
+    { "name": "Final Cut", "label": "FC", "kind": "video", "colorA": "#A78BFA", "colorB": "#351C75" },
+    { "name": "DaVinci", "label": "DV", "kind": "color", "colorA": "#F472B6", "colorB": "#6D28D9" },
+    { "name": "YouTube", "label": "▶", "kind": "play", "colorA": "#FF4D4D", "colorB": "#C1121F" },
+    { "name": "Captions", "label": "CC", "kind": "text", "colorA": "#FDE68A", "colorB": "#A16207" },
+    { "name": "Charts", "label": "↗", "kind": "chart", "colorA": "#49E5FF", "colorB": "#0F62FE" },
+    { "name": "Motion", "label": "M", "kind": "motion", "colorA": "#43FF9A", "colorB": "#148A53" }
+  ]
+}
